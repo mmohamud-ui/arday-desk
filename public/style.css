@@ -1,0 +1,39 @@
+/* Follows the chat's own light and dark tokens (--aic-*), with fallbacks for the moment before its script loads. */
+:root {
+  color-scheme: light dark;
+  --sky: #1f6fc4;
+  --band: #0c2f57;
+  --ink: var(--aic-ink, light-dark(#14202e, #eef3f8));
+  --muted: var(--aic-muted, light-dark(#55657a, #a9b7c8));
+  --line: var(--aic-border, light-dark(#d5dee8, #2f3c4c));
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--aic-ground, light-dark(#fff, #10161d)); color: var(--ink); font: 400 16px/1.55 'Readex Pro', system-ui, sans-serif; }
+header { background: var(--band); color: #fff; padding: 20px max(20px, calc((100vw - 1180px) / 2)) 92px; }
+.bar { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+.languages { display: flex; flex-wrap: wrap; gap: 4px; }
+.languages a { color: #d4e5f8; text-decoration: none; padding: 8px 12px; border-radius: 8px; }
+.languages a:hover { background: #ffffff1f; }
+.languages a[aria-current] { background: #fff; color: var(--band); font-weight: 600; }
+.languages a:focus-visible { outline: 3px solid #ffd257; outline-offset: 2px; }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.15; margin: 44px 0 10px; font-weight: 700; text-wrap: balance; }
+header p { margin: 0; max-width: 58ch; font-size: 18px; color: #d4e5f8; }
+main { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 40px; max-width: 1220px; margin: -56px auto 0; padding: 0 20px 64px; }
+aiconnect-chat { display: block; --aic-inline-height: 620px; }
+aside { padding-top: 84px; }
+h2 { font-size: 19px; margin: 0 0 10px; }
+.dates { list-style: none; margin: 0 0 32px; padding: 0; }
+.dates li { display: flex; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.dates time { flex: 0 0 5.5em; font-weight: 600; color: light-dark(var(--sky), #8dc0f5); }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th { font-weight: 600; color: var(--muted); }
+th, td { text-align: start; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+[dir='rtl'] :is(th, td) { padding: 9px 0 9px 12px; }
+td:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+[dir='rtl'] td:last-child { text-align: right; }
+.demo { color: var(--muted); font-size: 14px; margin-top: 24px; }
+@media (max-width: 860px) {
+  main { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  aside { padding-top: 0; }
+}

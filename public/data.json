@@ -1,0 +1,32 @@
+{
+  "university": "Hilaal University",
+  "note": "Hilaal University is invented for this demo. Every programme, fee, date and office is sample data.",
+  "currency": "KES",
+  "semester": { "name": "January 2027", "instalmentDates": ["2027-01-15", "2027-02-15", "2027-03-15", "2027-04-01"] },
+  "programmes": [
+    { "id": "BBA", "name": "Bachelor of Business Administration", "faculty": "business", "level": "bachelor", "years": 4, "semesterFee": 62000, "entry": "KCSE mean grade C+ or equivalent" },
+    { "id": "BIT", "name": "Bachelor of Information Technology", "faculty": "computing", "level": "bachelor", "years": 4, "semesterFee": 68000, "entry": "KCSE mean grade C+ with C in mathematics, or equivalent" },
+    { "id": "BED", "name": "Bachelor of Education (Arts)", "faculty": "education", "level": "bachelor", "years": 4, "semesterFee": 58000, "entry": "KCSE mean grade C+ with C+ in two teaching subjects, or equivalent" },
+    { "id": "DIT", "name": "Diploma in Information Technology", "faculty": "computing", "level": "diploma", "years": 2, "semesterFee": 38500, "entry": "KCSE mean grade C- or equivalent" },
+    { "id": "DBM", "name": "Diploma in Business Management", "faculty": "business", "level": "diploma", "years": 2, "semesterFee": 36000, "entry": "KCSE mean grade C- or equivalent" },
+    { "id": "MED", "name": "Master of Education", "faculty": "education", "level": "master", "years": 2, "semesterFee": 95000, "entry": "Bachelor's degree, second class or above" }
+  ],
+  "dates": [
+    { "date": "2027-01-04", "topic": "registration", "event": "Registration opens" },
+    { "date": "2027-01-11", "topic": "classes", "event": "Classes begin" },
+    { "date": "2027-01-15", "topic": "fees", "event": "First fee instalment due" },
+    { "date": "2027-01-22", "topic": "registration", "event": "Late registration closes" },
+    { "date": "2027-03-26", "topic": "exams", "event": "Exam cards available to cleared students" },
+    { "date": "2027-04-01", "topic": "fees", "event": "Full semester fee due" },
+    { "date": "2027-04-12", "topic": "exams", "event": "Final exams begin" },
+    { "date": "2027-05-07", "topic": "exams", "event": "Results published" }
+  ],
+  "policies": [
+    { "topic": "exam_card", "title": "Getting an exam card", "office": "Examinations Office", "steps": ["Pay the full semester fee by the due date.", "Check that every unit you study appears on your registration.", "Collect the exam card from the Examinations Office with your student ID."] },
+    { "topic": "missing_marks", "title": "A mark is missing", "office": "Examinations Office", "steps": ["Wait until the results date has passed.", "Confirm that you were registered for the unit and signed the exam attendance sheet.", "Report the unit code and semester within 14 days of the results date."] },
+    { "topic": "payment_not_showing", "title": "A payment is not showing on the account", "office": "Finance Office", "steps": ["Allow one working day for the payment to post.", "Keep the bank slip or mobile money confirmation.", "If it is still missing, take the confirmation to the Finance Office. Do not pay twice."] },
+    { "topic": "deferment", "title": "Deferring a semester", "office": "Registrar's Office", "steps": ["Apply before late registration closes.", "State the reason and the semester you plan to return.", "Wait for the written approval before you stop attending."] },
+    { "topic": "transcript", "title": "Requesting a transcript", "office": "Registrar's Office", "steps": ["Clear any fee balance.", "Fill in the transcript request form.", "Collect it after five working days."] },
+    { "topic": "refund", "title": "Asking for a refund", "office": "Finance Office", "steps": ["Apply in writing with the payment confirmation.", "The Finance Office checks the account balance.", "An approved refund goes back to the account that paid."] }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-aic-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arday Desk</title>
+    <meta name="description" content="A student help desk in English, Somali, Arabic and Kiswahili that answers on each student's own AI account." />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/style.css" />
+    <!-- Add data-site-key="tpk_..." to this tag once you have a TensorPass site key. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.27/dist/aiconnect-elements.js" defer></script>
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <strong>Arday Desk</strong>
+        <nav class="languages" aria-label="Language"></nav>
+      </div>
+      <h1 data-word="title"></h1>
+      <p data-word="lead"></p>
+    </header>
+    <main>
+      <section class="desk"></section>
+      <aside>
+        <section>
+          <h2 data-word="dates"></h2>
+          <ul class="dates"></ul>
+        </section>
+        <section>
+          <h2 data-word="programmes"></h2>
+          <div class="scroll">
+            <table>
+              <thead><tr><th data-word="programme"></th><th data-word="years"></th><th data-word="fee"></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+        <p class="demo" data-word="demo"></p>
+      </aside>
+    </main>
+  </body>
+</html>
