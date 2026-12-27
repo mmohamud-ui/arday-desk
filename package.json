@@ -1,0 +1,14 @@
+{
+  "name": "arday-desk",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "A student help desk in English, Somali, Arabic and Kiswahili that answers on each student's own AI account, built with TensorPass AI Connect.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.3" }
+}
